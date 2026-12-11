@@ -1,315 +1,243 @@
 <!DOCTYPE html>
 <html lang="nl">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Autorijschool Alan | Rijbewijs halen in Almere</title>
-    <meta name="description"
-        content="Autorijschool Alan in Almere. Persoonlijke rijlessen, hoge slagingspercentages. Rijbewijs in 1 keer halen met geduldige instructeur.">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;700;900&display=swap" rel="stylesheet">
-    <script src="https://cdn.tailwindcss.com"></script>
-    <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    fontFamily: { sans: ['Overpass', 'sans-serif'] },
-                    colors: {
-                        ink: '#13203B',
-                        road: '#0A4C9A',
-                        plate: '#F7C600',
-                        mist: '#F1F3F6'
-                    }
-                }
-            }
-        }
-    </script>
-    <style>
-        html { scroll-behavior: smooth; scroll-padding-top: 5rem; }
-        a:focus-visible, button:focus-visible { outline: 3px solid #F7C600; outline-offset: 3px; }
-        h1, h2 { letter-spacing: -0.02em; text-wrap: balance; }
-        @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
-    </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Autorijschool Alan | Rijbewijs halen in Almere</title>
+<meta name="description" content="Autorijschool Alan in Almere. Persoonlijke rijlessen, hoge slagingspercentages. Rijbewijs in 1 keer halen met geduldige instructeur.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700;800&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+tailwind.config = { theme: { extend: {
+  fontFamily: { sans: ['"Plus Jakarta Sans"', 'sans-serif'] },
+  colors: { night: '#081535', blue: { brand: '#1B55E2' }, sun: '#FFC62E', mist: '#F3F6FC' }
+}}}
+</script>
+<style>
+  html{scroll-behavior:smooth;scroll-padding-top:5rem}
+  h1,h2{letter-spacing:-.035em;text-wrap:balance}
+  .wrap{max-width:72rem;margin:auto;padding-left:1.25rem;padding-right:1.25rem}
+  .lane{height:6px;background:repeating-linear-gradient(90deg,#FFC62E 0 42px,transparent 42px 70px)}
+  a:focus-visible,button:focus-visible{outline:3px solid #FFC62E;outline-offset:3px}
+  @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
 </head>
+<body class="font-sans bg-white text-night antialiased leading-relaxed">
 
-<body class="font-sans text-ink bg-white antialiased text-[17px] leading-relaxed">
-
-    <!-- Navigation -->
-    <nav id="navbar" class="fixed top-0 inset-x-0 z-50 bg-white border-b border-slate-200">
-        <div id="top-bar" class="bg-ink text-white text-xs h-8 overflow-hidden transition-all duration-300">
-            <div class="max-w-6xl mx-auto px-5 h-full flex justify-between items-center">
-                <span>Maandag - Zondag : 09:00 - 20:00</span>
-                <a href="tel:0614792720" class="hidden sm:block font-semibold hover:text-plate">06-14792720</a>
-            </div>
-        </div>
-        <div class="max-w-6xl mx-auto px-5 h-20 flex items-center justify-between">
-            <a href="#" class="flex items-center gap-3">
-                <span class="w-11 h-11 bg-road text-white rounded-md grid place-items-center font-black text-2xl">A</span>
-                <span class="leading-none">
-                    <span class="block font-semibold">Autorijschool</span>
-                    <span class="block font-black text-road text-xl">ALAN</span>
-                </span>
-            </a>
-            <div class="hidden md:flex items-center gap-8 font-semibold">
-                <a href="#over" class="hover:text-road">Over Alan</a>
-                <a href="#geslaagden" class="hover:text-road">Geslaagden</a>
-                <a href="#contact" class="bg-road text-white px-5 py-2.5 rounded-md hover:bg-ink">Contact</a>
-            </div>
-            <button id="mobile-menu-btn" class="md:hidden p-2" aria-label="Menu" aria-expanded="false">
-                <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                    <path d="M4 6h16M4 12h16M4 18h16" />
-                </svg>
-            </button>
-        </div>
-        <div id="mobile-menu" class="hidden md:hidden border-t border-slate-200 px-5 py-3 font-semibold">
-            <a href="#over" class="block py-3">Over Alan</a>
-            <a href="#geslaagden" class="block py-3">Geslaagden</a>
-            <a href="#contact" class="block py-3 text-road">Contact</a>
-        </div>
-    </nav>
-
-    <!-- Hero -->
-    <header class="bg-mist pt-28">
-        <div class="max-w-6xl mx-auto px-5 py-14 lg:py-20 grid lg:grid-cols-[1.1fr_1fr] gap-12 items-center">
-            <div>
-                <h1 class="text-5xl sm:text-7xl font-black leading-[1.02]">Leren rijden met vertrouwen</h1>
-                <p class="mt-5 text-xl max-w-lg">Persoonlijke rijlessen in Almere met een geduldige, professionele instructeur.</p>
-
-                <div class="mt-8 flex flex-wrap items-center gap-5">
-                    <a href="tel:0614792720" aria-label="Bel 06-14792720"
-                        class="flex items-stretch rounded-lg overflow-hidden border-2 border-ink bg-plate hover:-translate-y-0.5 transition-transform">
-                        <span class="bg-road text-white text-xs font-bold flex items-end px-2 pb-2">NL</span>
-                        <span class="px-5 py-2.5 text-2xl sm:text-3xl font-black tracking-wide">06-14792720</span>
-                    </a>
-                    <a href="#contact" class="font-bold text-road underline underline-offset-4 decoration-2 hover:text-ink">Plan een proefles</a>
-                </div>
-
-                <p class="mt-6 font-semibold">
-                    <span class="text-amber-500 tracking-widest" aria-label="5 sterren">★★★★★</span>
-                    229 Google Reviews
-                </p>
-            </div>
-
-            <div class="bg-white rounded-xl overflow-hidden border border-slate-200">
-                <img src="car.webp" alt="Rijles auto" class="w-full h-72 object-cover">
-                <div class="p-6">
-                    <div class="flex flex-wrap justify-between gap-2">
-                        <a href="https://www.cbr.nl/nl/service/nl/rijscholen/autorijschool-alan" target="_blank"
-                            rel="noopener noreferrer" class="font-bold text-road underline underline-offset-4">CBR Erkend</a>
-                        <span class="text-slate-600">Rijschoolnummer 2416F9</span>
-                    </div>
-                    <dl class="mt-5 pt-5 border-t border-slate-200 grid grid-cols-3 gap-3">
-                        <div><dd class="text-3xl font-black">71%</dd><dt class="text-sm text-slate-600">Eerste examen</dt></div>
-                        <div><dd class="text-3xl font-black">81%</dd><dt class="text-sm text-slate-600">Herexamen</dt></div>
-                        <div><dd class="text-3xl font-black">74%</dd><dt class="text-sm text-slate-600">Totaal Rijschool</dt></div>
-                    </dl>
-                </div>
-            </div>
-        </div>
-
-        <div class="bg-road text-white">
-            <ul class="max-w-6xl mx-auto px-5 py-8 grid md:grid-cols-3 gap-6">
-                <li><strong class="block text-lg">Ervaren rijschool</strong>Autorijschool Alan geeft al meer dan 15 jaar rijles.</li>
-                <li><strong class="block text-lg">Hoog slagingspercentage</strong>Elk detail wordt voorbereid voor het praktijkexamen.</li>
-                <li><strong class="block text-lg">Betalen in termijnen</strong>Betalen in termijnen voor een pakket is absoluut mogelijk.</li>
-            </ul>
-        </div>
-    </header>
-
-    <!-- About -->
-    <section id="over" class="py-20 lg:py-28">
-        <div class="max-w-6xl mx-auto px-5 grid lg:grid-cols-2 gap-14 items-start">
-            <figure>
-                <!-- Vervang deze stockfoto door een echte foto van Alan -->
-                <img src="https://images.unsplash.com/photo-1449965408869-eaa3f722e40d?w=800&h=600&fit=crop"
-                    alt="Rijinstructeur" class="w-full aspect-[4/3] object-cover rounded-xl">
-                <figcaption class="mt-3 flex flex-wrap justify-between gap-2">
-                    <span><strong>Alan</strong>, rijinstructeur & eigenaar</span>
-                    <span>
-                        <a href="https://www.cbr.nl/nl/service/nl/rijscholen/autorijschool-alan" target="_blank"
-                            rel="noopener noreferrer" class="text-road font-bold underline underline-offset-4">CBR Erkend</a>
-                        sinds 2015
-                    </span>
-                </figcaption>
-            </figure>
-            <div>
-                <h2 class="text-4xl font-black">Wie zijn wij?</h2>
-                <p class="mt-5 text-lg">Bij ons kun je met plezier leren rijden en op een effectieve wijze je rijbewijs halen
-                    bij een gediplomeerde en ervaren rijinstructeur. Ben je op zoek naar een betrouwbare rijschool? En wil je
-                    goedkoop, snel en veilig je rijbewijs halen? Dan ben je bij ons aan het goede adres.</p>
-                <dl class="mt-8 divide-y divide-slate-200 border-y border-slate-200">
-                    <div class="py-4"><dt class="font-bold">Ophaal en breng service</dt><dd class="text-slate-600">Je wordt naar keuze van huis, werk of school gehaald en / of gebracht</dd></div>
-                    <div class="py-4"><dt class="font-bold">Betalingen</dt><dd class="text-slate-600">Betalen in termijnen is voor alle pakketten mogelijk</dd></div>
-                    <div class="py-4"><dt class="font-bold">Faalangst</dt><dd class="text-slate-600">Heb je last van faalangst? Geen probleem we lossen het samen op.</dd></div>
-                    <div class="py-4"><dt class="font-bold">Eerder gehaald?</dt><dd class="text-slate-600">Geld terug van je overige lessen na het behalen van je rijbewijs.</dd></div>
-                </dl>
-            </div>
-        </div>
-    </section>
-
-    <!-- Resultaten -->
-    <section id="resultaten" class="py-20 bg-ink text-white">
-        <div class="max-w-6xl mx-auto px-5 grid lg:grid-cols-2 gap-12">
-            <div>
-                <h2 class="text-4xl font-black">Resultaten voor Auto</h2>
-                <p class="mt-4 text-lg text-slate-300 max-w-md">Trots op onze hoge slagingspercentages bij examenlocatie
-                    <strong class="text-white">Emmeloord</strong>. Onze gerichte en persoonlijke begeleiding werpt zijn vruchten af!</p>
-            </div>
-            <div class="space-y-7">
-                <div>
-                    <div class="flex justify-between items-end"><h3 class="font-bold text-lg">Eerste Examens</h3><span class="text-3xl font-black">71%</span></div>
-                    <div class="mt-2 h-3 bg-white/15"><div class="h-full w-[71%] bg-plate"></div></div>
-                    <p class="mt-1 text-sm text-slate-300">Gebaseerd op 45 examens</p>
-                </div>
-                <div>
-                    <div class="flex justify-between items-end"><h3 class="font-bold text-lg">Herexamens</h3><span class="text-3xl font-black">81%</span></div>
-                    <div class="mt-2 h-3 bg-white/15"><div class="h-full w-[81%] bg-plate"></div></div>
-                    <p class="mt-1 text-sm text-slate-300">Gebaseerd op 21 examens</p>
-                </div>
-                <div>
-                    <div class="flex justify-between items-end"><h3 class="font-bold text-lg">Totaal Rijschool</h3><span class="text-3xl font-black">74%</span></div>
-                    <div class="mt-2 h-3 bg-white/15"><div class="h-full w-[74%] bg-plate"></div></div>
-                    <p class="mt-1 text-sm text-slate-300">Gemiddeld slagingspercentage</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Geslaagden -->
-    <section id="geslaagden" class="py-20 lg:py-28 bg-mist">
-        <div class="max-w-6xl mx-auto px-5">
-            <h2 class="text-4xl font-black">Geslaagde leerlingen</h2>
-            <p class="mt-3 text-lg max-w-xl">Elke foto vertelt een verhaal van hard werken, doorzettingsvermogen en succes. Jij bent de volgende!</p>
-
-            <div class="mt-12 grid sm:grid-cols-2 lg:grid-cols-3 gap-x-7 gap-y-12">
-                <figure>
-                    <img src="morghan.webp" alt="Morghan" class="w-full aspect-[4/5] object-cover rounded-xl">
-                    <blockquote class="mt-4">"Beste rijschool van Almere! Alan is vriendelijk, sociaal, streng maar rechtvaardig en geduldig. Dank zij hem heb ik mijn rijbewijs in 1x gehaald met zelfvertrouwen."</blockquote>
-                    <figcaption class="mt-3"><strong>Morghan</strong>, geslaagd in 2024 <span class="text-amber-500" aria-label="5 sterren">★★★★★</span></figcaption>
-                </figure>
-                <figure>
-                    <img src="masin.webp" alt="Masin" class="w-full aspect-[4/5] object-cover rounded-xl">
-                    <blockquote class="mt-4">"Leren rijden met vertrouwen"</blockquote>
-                    <figcaption class="mt-3"><strong>Masin</strong>, geslaagd in 2024 <span class="text-amber-500" aria-label="5 sterren">★★★★★</span></figcaption>
-                </figure>
-                <figure>
-                    <img src="jip.webp" alt="Jip" class="w-full aspect-[4/5] object-cover rounded-xl">
-                    <blockquote class="mt-4">"In 1x geslaagd super fijn!"</blockquote>
-                    <figcaption class="mt-3"><strong>Jip</strong>, geslaagd in 2024 <span class="text-amber-500" aria-label="5 sterren">★★★★★</span></figcaption>
-                </figure>
-                <figure>
-                    <img src="larsse.webp" alt="Larsse" class="w-full aspect-[4/5] object-cover rounded-xl">
-                    <blockquote class="mt-4">"Uitstekende rijschool en rij-instructeur!"</blockquote>
-                    <figcaption class="mt-3"><strong>Larsse</strong>, geslaagd in 2024 <span class="text-amber-500" aria-label="5 sterren">★★★★★</span></figcaption>
-                </figure>
-                <figure>
-                    <img src="charley.webp" alt="Charley" class="w-full aspect-[4/5] object-cover rounded-xl">
-                    <blockquote class="mt-4">"Fantastische rijschool, ervaren en professionele rij-instructeur met een persoonlijke aanpak!"</blockquote>
-                    <figcaption class="mt-3"><strong>Charley</strong>, geslaagd in 2024 <span class="text-amber-500" aria-label="5 sterren">★★★★★</span></figcaption>
-                </figure>
-                <figure>
-                    <img src="kim.webp" alt="Kim" class="w-full aspect-[4/5] object-cover rounded-xl">
-                    <blockquote class="mt-4">"Echt een top rijschool! Met Alan slaag je gegarandeerd!"</blockquote>
-                    <figcaption class="mt-3"><strong>Kim</strong>, geslaagd in 2024 <span class="text-amber-500" aria-label="5 sterren">★★★★★</span></figcaption>
-                </figure>
-            </div>
-        </div>
-    </section>
-
-    <!-- Pakketten -->
-    <section id="pakketten" class="py-20 lg:py-28">
-        <div class="max-w-3xl mx-auto px-5">
-            <h2 class="text-4xl font-black">Rijlespakketten</h2>
-            <p class="mt-3 text-lg">Elk pakket is inclusief een praktijkexamen. Rijbewijs gehaald en nog lessen over? Dan krijg je geld terug van de overige lessen.</p>
-            <table class="mt-10 w-full text-left border-t-4 border-ink">
-                <thead class="sr-only"><tr><th>Pakket</th><th>Inhoud</th><th>Prijs</th></tr></thead>
-                <tbody class="divide-y divide-slate-200">
-                    <tr><th class="py-5 pr-3">Pakket 1</th><td>15 Rijlessen + praktijkexamen</td><td class="text-right text-2xl font-black whitespace-nowrap">€ 1250</td></tr>
-                    <tr><th class="py-5 pr-3">Pakket 2</th><td>20 Rijlessen + praktijkexamen</td><td class="text-right text-2xl font-black whitespace-nowrap">€ 1550</td></tr>
-                    <tr><th class="py-5 pr-3">Pakket 3</th><td>25 Rijlessen + praktijkexamen</td><td class="text-right text-2xl font-black whitespace-nowrap">€ 1850</td></tr>
-                    <tr><th class="py-5 pr-3">Pakket 4</th><td>30 Rijlessen + praktijkexamen</td><td class="text-right text-2xl font-black whitespace-nowrap">€ 2150</td></tr>
-                    <tr><th class="py-5 pr-3">Pakket 5</th><td>35 Rijlessen + praktijkexamen</td><td class="text-right text-2xl font-black whitespace-nowrap">€ 2450</td></tr>
-                    <tr><th class="py-5 pr-3">Pakket 6</th><td>40 Rijlessen + praktijkexamen</td><td class="text-right text-2xl font-black whitespace-nowrap">€ 2750</td></tr>
-                </tbody>
-            </table>
-        </div>
-    </section>
-
-    <!-- Contact -->
-    <section id="contact" class="py-20 lg:py-28 bg-road text-white">
-        <div class="max-w-6xl mx-auto px-5 grid lg:grid-cols-2 gap-12">
-            <div>
-                <h2 class="text-4xl sm:text-5xl font-black">Klaar om te starten?</h2>
-                <p class="mt-4 text-lg max-w-md">Beller is sneller, of stuur anders een bericht via WhatsApp of Email.</p>
-                <div class="mt-8 flex flex-wrap gap-4 font-bold">
-                    <a href="tel:0614792720" class="bg-plate text-ink px-6 py-3 rounded-md hover:bg-white">Bel 06-14792720</a>
-                    <a href="https://wa.me/31614792720" target="_blank" rel="noopener noreferrer"
-                        class="border-2 border-white px-6 py-3 rounded-md hover:bg-white hover:text-road">Stuur een WhatsApp</a>
-                </div>
-            </div>
-            <dl class="divide-y divide-white/25 border-y border-white/25">
-                <div class="py-5"><dt class="text-blue-200">Telefoon</dt><dd class="text-xl font-bold"><a href="tel:0614792720">06-14792720</a></dd></div>
-                <div class="py-5"><dt class="text-blue-200">E-mail</dt><dd class="text-xl font-bold break-all"><a href="mailto:autorijschoolalan@hotmail.nl">autorijschoolalan@hotmail.nl</a></dd></div>
-                <div class="py-5"><dt class="text-blue-200">Adres</dt><dd>
-                    <span class="block text-xl font-bold">Kretastraat 82</span>1339 VX Almere<br>
-                    <a href="https://maps.app.goo.gl/Z3LfsyrtgbR3LUM3A" target="_blank" rel="noopener noreferrer"
-                        class="font-bold underline underline-offset-4">Bekijk op Google Maps</a></dd></div>
-                <div class="py-5"><dt class="text-blue-200">CBR Rijschoolnummer</dt><dd class="text-xl font-bold">2416F9</dd></div>
-            </dl>
-        </div>
-    </section>
-
-    <!-- Footer -->
-    <footer class="bg-ink text-slate-300 pt-12 pb-28 text-sm">
-        <div class="max-w-6xl mx-auto px-5">
-            <div class="flex flex-col md:flex-row justify-between gap-6">
-                <span class="text-white font-bold text-lg">Autorijschool Alan</span>
-                <div class="flex flex-wrap gap-6">
-                    <a href="#over" class="hover:text-white">Over</a>
-                    <a href="#geslaagden" class="hover:text-white">Geslaagden</a>
-                    <a href="#geslaagden" class="hover:text-white">Reviews</a>
-                    <a href="#contact" class="hover:text-white">Contact</a>
-                </div>
-            </div>
-            <div class="mt-8 pt-6 border-t border-white/15 flex flex-col md:flex-row justify-between gap-4">
-                <div class="flex gap-5">
-                    <a href="https://wa.me/31614792720" target="_blank" rel="noopener noreferrer" class="hover:text-white">WhatsApp</a>
-                    <a href="https://www.instagram.com/autorijschoolalan/" target="_blank" rel="noopener noreferrer" class="hover:text-white">Instagram</a>
-                    <a href="https://www.facebook.com/people/Autorijschool-ALAN/100051764816087/" target="_blank" rel="noopener noreferrer" class="hover:text-white">Facebook</a>
-                </div>
-                <span>Copyright &copy; <script>document.write(new Date().getFullYear());</script> Autorijschool Alan -
-                    <a href="Algemenevoorwaarden.pdf" target="_blank" class="underline hover:text-white">Algemene voorwaarden</a></span>
-            </div>
-        </div>
-    </footer>
-
-    <!-- WhatsApp Floating Button -->
-    <a href="https://wa.me/31614792720" target="_blank" rel="noopener noreferrer"
-        class="fixed bottom-5 right-5 z-[100] bg-[#25D366] text-white p-4 rounded-full shadow-lg"
-        aria-label="Contacteer ons via WhatsApp">
-        <svg class="w-7 h-7 fill-current" viewBox="0 0 24 24">
-            <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946C.06 5.348 5.397.01 12.008.01c3.202.001 6.212 1.246 8.477 3.514 2.266 2.268 3.507 5.28 3.505 8.484-.004 6.657-5.34 11.997-11.953 11.997-2.005-.001-3.973-.502-5.724-1.457L0 24zm6.59-4.846c1.6.95 3.16 1.455 4.793 1.459 5.429 0 9.849-4.317 9.851-9.623.002-2.57-1.002-4.99-2.83-6.82C16.571 2.341 14.16 1.343 11.6 1.345c-5.431 0-9.85 4.318-9.853 9.624 0 1.954.512 3.86 1.481 5.541l-.97 3.542 3.659-.958zM17.47 14.39c-.32-.16-1.89-.93-2.18-1.04-.3-.1-.51-.16-.72.16-.21.32-.82 1.04-1 1.25-.19.21-.38.24-.7.08-.32-.16-1.34-.49-2.56-1.58-.95-.84-1.59-1.89-1.78-2.2-.19-.32-.02-.49.14-.65.15-.14.32-.38.48-.56.16-.18.21-.3.32-.5.1-.2.05-.38-.03-.54-.08-.16-.72-1.73-.98-2.37-.26-.63-.52-.54-.72-.55-.18-.01-.4-.01-.61-.01-.21 0-.56.08-.85.4-.29.32-1.12 1.1-1.12 2.68s1.15 3.1 1.31 3.32c.16.22 2.27 3.47 5.5 4.87.77.33 1.37.53 1.84.68.77.24 1.48.21 2.04.13.62-.09 1.89-.77 2.15-1.52.26-.75.26-1.4.19-1.52-.07-.12-.27-.19-.59-.35z" />
-        </svg>
+<nav class="fixed inset-x-0 top-0 z-50 bg-night text-white">
+  <div id="top-bar" class="h-8 overflow-hidden transition-all duration-300 bg-blue-brand text-xs font-medium">
+    <div class="wrap h-full flex items-center justify-between">
+      <span>Maandag - Zondag : 09:00 - 20:00</span>
+      <a href="tel:0614792720" class="hidden sm:block">06-14792720</a>
+    </div>
+  </div>
+  <div class="wrap h-20 flex items-center justify-between">
+    <a href="#" class="flex items-center gap-3">
+      <span class="grid place-items-center w-11 h-11 rounded-xl bg-sun text-night text-2xl font-extrabold">A</span>
+      <span class="leading-tight font-bold">Autorijschool<span class="block text-sun font-extrabold">ALAN</span></span>
     </a>
+    <div class="hidden md:flex items-center gap-8 font-medium">
+      <a href="#over" class="hover:text-sun">Over Alan</a>
+      <a href="#geslaagden" class="hover:text-sun">Geslaagden</a>
+      <a href="#pakketten" class="hover:text-sun">Pakketten</a>
+      <a href="#contact" class="bg-sun text-night font-bold px-6 py-3 rounded-full">Contact</a>
+    </div>
+    <button id="mobile-menu-btn" class="md:hidden p-2" aria-label="Menu" aria-expanded="false">
+      <svg class="w-7 h-7" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+    </button>
+  </div>
+  <div id="mobile-menu" class="hidden md:hidden px-5 pb-4 font-medium">
+    <a href="#over" class="block py-3">Over Alan</a>
+    <a href="#geslaagden" class="block py-3">Geslaagden</a>
+    <a href="#pakketten" class="block py-3">Pakketten</a>
+    <a href="#contact" class="block py-3 text-sun font-bold">Contact</a>
+  </div>
+</nav>
 
-    <script>
-        const menuBtn = document.getElementById('mobile-menu-btn');
-        const mobileMenu = document.getElementById('mobile-menu');
-        const topBar = document.getElementById('top-bar');
+<header class="bg-night text-white pt-28">
+  <div class="wrap py-14 lg:py-24 grid lg:grid-cols-2 gap-12 items-center">
+    <div>
+      <h1 class="text-5xl sm:text-7xl font-extrabold leading-[1.02]">Leren rijden met vertrouwen</h1>
+      <p class="mt-6 text-xl text-blue-100 max-w-md">Persoonlijke rijlessen in Almere met een geduldige, professionele instructeur.</p>
+      <div class="mt-8 flex flex-wrap gap-4 font-bold">
+        <a href="tel:0614792720" class="bg-sun text-night px-8 py-4 rounded-full">Bel 06-14792720</a>
+        <a href="#contact" class="border-2 border-white/40 px-8 py-4 rounded-full hover:border-white">Plan een proefles</a>
+      </div>
+      <p class="mt-8 font-bold"><span class="text-sun tracking-widest">★★★★★</span> 229 Google Reviews</p>
+    </div>
+    <div class="relative pb-14">
+      <img src="car.webp" alt="Rijles auto" class="w-full aspect-[4/3] object-cover rounded-[2rem]">
+      <div class="absolute bottom-0 inset-x-4 bg-white text-night rounded-2xl p-5 shadow-2xl">
+        <p class="text-sm font-medium">
+          <a href="https://www.cbr.nl/nl/service/nl/rijscholen/autorijschool-alan" target="_blank" rel="noopener noreferrer" class="font-extrabold text-blue-brand underline">CBR Erkend</a>,
+          rijschoolnummer 2416F9
+        </p>
+        <dl class="mt-3 grid grid-cols-3 gap-2">
+          <div><dd class="text-3xl font-extrabold">71%</dd><dt class="text-xs">Eerste examen</dt></div>
+          <div><dd class="text-3xl font-extrabold">81%</dd><dt class="text-xs">Herexamen</dt></div>
+          <div><dd class="text-3xl font-extrabold">74%</dd><dt class="text-xs">Totaal Rijschool</dt></div>
+        </dl>
+      </div>
+    </div>
+  </div>
+  <div class="lane"></div>
+</header>
 
-        menuBtn.addEventListener('click', () => {
-            const hidden = mobileMenu.classList.toggle('hidden');
-            menuBtn.setAttribute('aria-expanded', !hidden);
-        });
+<div class="bg-sun">
+  <ul class="wrap py-8 grid md:grid-cols-3 gap-6">
+    <li><strong class="block text-lg font-extrabold">Ervaren rijschool</strong>Autorijschool Alan geeft al meer dan 15 jaar rijles.</li>
+    <li><strong class="block text-lg font-extrabold">Hoog slagingspercentage</strong>Elk detail wordt voorbereid voor het praktijkexamen.</li>
+    <li><strong class="block text-lg font-extrabold">Betalen in termijnen</strong>Betalen in termijnen voor een pakket is absoluut mogelijk.</li>
+  </ul>
+</div>
 
-        mobileMenu.querySelectorAll('a').forEach(link => link.addEventListener('click', () => {
-            mobileMenu.classList.add('hidden');
-            menuBtn.setAttribute('aria-expanded', false);
-        }));
+<section id="over" class="py-20 lg:py-28">
+  <div class="wrap grid lg:grid-cols-2 gap-14 items-center">
+    <figure class="relative">
+      <!-- Vervang deze stockfoto door een echte foto van Alan -->
+      <img src="https://images.unsplash.com/photo-1449965408869-eaa3f722e40d?w=800&h=900&fit=crop" alt="Rijinstructeur" class="w-full aspect-[4/5] object-cover rounded-[2rem]">
+      <figcaption class="absolute left-4 bottom-4 bg-white rounded-2xl px-5 py-4">
+        <strong class="block text-lg">Alan</strong>Rijinstructeur & eigenaar<br>
+        <a href="https://www.cbr.nl/nl/service/nl/rijscholen/autorijschool-alan" target="_blank" rel="noopener noreferrer" class="font-bold text-blue-brand underline">CBR Erkend</a> sinds 2015
+      </figcaption>
+    </figure>
+    <div>
+      <h2 class="text-4xl sm:text-5xl font-extrabold">Wie zijn wij?</h2>
+      <p class="mt-5 text-lg text-slate-600">Bij ons kun je met plezier leren rijden en op een effectieve wijze je rijbewijs halen bij een gediplomeerde en ervaren rijinstructeur. Ben je op zoek naar een betrouwbare rijschool? En wil je goedkoop, snel en veilig je rijbewijs halen? Dan ben je bij ons aan het goede adres.</p>
+      <div class="mt-8 grid sm:grid-cols-2 gap-4">
+        <div class="bg-mist rounded-2xl p-5"><h3 class="font-extrabold">Ophaal en breng service</h3><p class="mt-1 text-sm">Je wordt naar keuze van huis, werk of school gehaald en / of gebracht</p></div>
+        <div class="bg-mist rounded-2xl p-5"><h3 class="font-extrabold">Betalingen</h3><p class="mt-1 text-sm">Betalen in termijnen is voor alle pakketten mogelijk</p></div>
+        <div class="bg-mist rounded-2xl p-5"><h3 class="font-extrabold">Faalangst</h3><p class="mt-1 text-sm">Heb je last van faalangst? Geen probleem we lossen het samen op.</p></div>
+        <div class="bg-mist rounded-2xl p-5"><h3 class="font-extrabold">Eerder gehaald?</h3><p class="mt-1 text-sm">Geld terug van je overige lessen na het behalen van je rijbewijs.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
 
-        window.addEventListener('scroll', () => {
-            topBar.classList.toggle('-mt-8', window.scrollY > 20);
-        });
-    </script>
+<section id="pakketten" class="py-20 lg:py-28 bg-night text-white">
+  <div class="wrap">
+    <h2 class="text-4xl sm:text-5xl font-extrabold">Rijlespakketten</h2>
+    <p class="mt-4 text-lg text-blue-100 max-w-2xl">Elk pakket is inclusief een praktijkexamen. Rijbewijs gehaald en nog lessen over? Dan krijg je geld terug van de overige lessen.</p>
+    <div id="packages" class="mt-12 grid sm:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+    <noscript><p class="mt-8">15 lessen € 1220, 20 lessen € 1520, 25 lessen € 1820, 30 lessen € 2120, 35 lessen € 2420, 40 lessen € 2720.</p></noscript>
+    <p class="mt-8 text-blue-100">Betalen in termijnen is voor alle pakketten mogelijk.</p>
+  </div>
+</section>
+
+<section id="resultaten" class="py-20 lg:py-28 bg-mist">
+  <div class="wrap">
+    <h2 class="text-4xl sm:text-5xl font-extrabold">Resultaten voor Auto</h2>
+    <p class="mt-4 text-lg max-w-2xl">Trots op onze hoge slagingspercentages bij examenlocatie <strong class="text-blue-brand">Emmeloord</strong>. Onze gerichte en persoonlijke begeleiding werpt zijn vruchten af!</p>
+    <div class="mt-10 grid md:grid-cols-3 gap-6">
+      <div class="bg-white rounded-3xl p-8"><p class="text-7xl font-extrabold text-blue-brand">71%</p><h3 class="mt-2 text-xl font-extrabold">Eerste Examens</h3><p class="text-slate-500">Gebaseerd op 45 examens</p></div>
+      <div class="bg-white rounded-3xl p-8"><p class="text-7xl font-extrabold text-blue-brand">81%</p><h3 class="mt-2 text-xl font-extrabold">Herexamens</h3><p class="text-slate-500">Gebaseerd op 21 examens</p></div>
+      <div class="bg-blue-brand text-white rounded-3xl p-8"><p class="text-7xl font-extrabold text-sun">74%</p><h3 class="mt-2 text-xl font-extrabold">Totaal Rijschool</h3><p>Gemiddeld slagingspercentage</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="geslaagden" class="py-20 lg:py-28">
+  <div class="wrap">
+    <h2 class="text-4xl sm:text-5xl font-extrabold">Geslaagde leerlingen</h2>
+    <p class="mt-4 text-lg max-w-2xl">Elke foto vertelt een verhaal van hard werken, doorzettingsvermogen en succes. Jij bent de volgende!</p>
+    <div id="students" class="mt-12 grid sm:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+  </div>
+</section>
+
+<section id="contact" class="bg-blue-brand text-white">
+  <div class="lane"></div>
+  <div class="wrap py-20 lg:py-28 grid lg:grid-cols-2 gap-12 items-center">
+    <div>
+      <h2 class="text-5xl sm:text-6xl font-extrabold">Klaar om te starten?</h2>
+      <p class="mt-5 text-xl">Beller is sneller, of stuur anders een bericht via WhatsApp of Email.</p>
+      <div class="mt-8 flex flex-wrap gap-4 font-bold">
+        <a href="tel:0614792720" class="bg-sun text-night px-8 py-4 rounded-full">Bel 06-14792720</a>
+        <a href="https://wa.me/31614792720" target="_blank" rel="noopener noreferrer" class="bg-white text-night px-8 py-4 rounded-full">Stuur een WhatsApp</a>
+      </div>
+    </div>
+    <div class="bg-white text-night rounded-3xl p-8 space-y-5">
+      <p><span class="block text-slate-500">Telefoon</span><a href="tel:0614792720" class="text-xl font-extrabold">06-14792720</a></p>
+      <p><span class="block text-slate-500">E-mail</span><a href="mailto:autorijschoolalan@hotmail.nl" class="text-lg font-extrabold break-all">autorijschoolalan@hotmail.nl</a></p>
+      <p><span class="block text-slate-500">Adres</span><strong class="text-xl">Kretastraat 82</strong><br>1339 VX Almere<br>
+        <a href="https://maps.app.goo.gl/Z3LfsyrtgbR3LUM3A" target="_blank" rel="noopener noreferrer" class="font-bold text-blue-brand underline">Bekijk op Google Maps</a></p>
+      <p><span class="block text-slate-500">CBR Rijschoolnummer</span><strong class="text-xl">2416F9</strong></p>
+    </div>
+  </div>
+</section>
+
+<footer class="bg-night text-slate-300 pt-12 pb-28 text-sm">
+  <div class="wrap">
+    <div class="flex flex-col md:flex-row justify-between gap-5">
+      <strong class="text-white text-lg">Autorijschool Alan</strong>
+      <div class="flex flex-wrap gap-6">
+        <a href="#over">Over</a><a href="#geslaagden">Geslaagden</a><a href="#geslaagden">Reviews</a><a href="#contact">Contact</a>
+      </div>
+    </div>
+    <div class="mt-8 pt-6 border-t border-white/15 flex flex-col md:flex-row justify-between gap-4">
+      <div class="flex gap-5">
+        <a href="https://wa.me/31614792720" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+        <a href="https://www.instagram.com/autorijschoolalan/" target="_blank" rel="noopener noreferrer">Instagram</a>
+        <a href="https://www.facebook.com/people/Autorijschool-ALAN/100051764816087/" target="_blank" rel="noopener noreferrer">Facebook</a>
+      </div>
+      <span>Copyright &copy; <script>document.write(new Date().getFullYear());</script> Autorijschool Alan -
+        <a href="Algemenevoorwaarden.pdf" target="_blank" class="underline">Algemene voorwaarden</a></span>
+    </div>
+  </div>
+</footer>
+
+<a href="https://wa.me/31614792720" target="_blank" rel="noopener noreferrer" aria-label="Contacteer ons via WhatsApp"
+   class="fixed bottom-5 right-5 z-[100] bg-[#25D366] text-night font-extrabold px-5 py-4 rounded-full shadow-xl">WhatsApp</a>
+
+<script>
+  // Pakketten: pas hier lessen en prijzen aan
+  const packages = [[15,1250],[20,1550],[25,1850],[30,2150],[35,2450],[40,2750]];
+  document.getElementById('packages').innerHTML = packages.map(([lessons, price], i) => `
+    <article class="flex flex-col bg-white text-night rounded-3xl overflow-hidden">
+      <div class="p-7">
+        <h3 class="font-extrabold text-blue-brand text-lg">Pakket ${i + 1}</h3>
+        <p class="mt-3 flex items-baseline gap-2"><span class="text-7xl font-extrabold tracking-tighter">${lessons}</span><span class="font-bold text-lg">Rijlessen</span></p>
+        <div class="mt-4 flex gap-1.5" aria-hidden="true">
+          ${packages.map((_, n) => `<span class="h-2 flex-1 rounded-full ${n <= i ? 'bg-sun' : 'bg-slate-200'}"></span>`).join('')}
+        </div>
+        <p class="mt-5 font-medium">✓ Praktijkexamen inbegrepen<br>✓ Geld terug van overige lessen</p>
+      </div>
+      <div class="mt-auto bg-mist border-t-2 border-dashed border-slate-300 p-7">
+        <p class="text-4xl font-extrabold">€ ${price}</p>
+        <a href="https://wa.me/31614792720?text=${encodeURIComponent(`Hallo Alan, ik heb interesse in Pakket ${i + 1} (${lessons} rijlessen).`)}"
+           target="_blank" rel="noopener noreferrer"
+           class="mt-4 block text-center bg-blue-brand hover:bg-night text-white font-bold py-3.5 rounded-full">Kies Pakket ${i + 1}</a>
+      </div>
+    </article>`).join('');
+
+  // Geslaagden: naam, foto, review
+  const students = [
+    ['Morghan','morghan.webp','Beste rijschool van Almere! Alan is vriendelijk, sociaal, streng maar rechtvaardig en geduldig. Dank zij hem heb ik mijn rijbewijs in 1x gehaald met zelfvertrouwen.'],
+    ['Masin','masin.webp','Leren rijden met vertrouwen'],
+    ['Jip','jip.webp','In 1x geslaagd super fijn!'],
+    ['Larsse','larsse.webp','Uitstekende rijschool en rij-instructeur!'],
+    ['Charley','charley.webp','Fantastische rijschool, ervaren en professionele rij-instructeur met een persoonlijke aanpak!'],
+    ['Kim','kim.webp','Echt een top rijschool! Met Alan slaag je gegarandeerd!']
+  ];
+  document.getElementById('students').innerHTML = students.map(([name, photo, quote]) => `
+    <figure class="bg-mist rounded-3xl overflow-hidden">
+      <div class="relative">
+        <img src="${photo}" alt="${name}" class="w-full aspect-[4/5] object-cover">
+        <span class="absolute top-4 left-4 bg-sun font-extrabold text-sm px-4 py-1.5 rounded-full">Geslaagd</span>
+      </div>
+      <div class="p-6">
+        <p class="text-amber-500 tracking-widest" aria-label="5 sterren">★★★★★</p>
+        <blockquote class="mt-2">"${quote}"</blockquote>
+        <figcaption class="mt-4"><strong>${name}</strong>, geslaagd in 2024</figcaption>
+      </div>
+    </figure>`).join('');
+
+  const menuBtn = document.getElementById('mobile-menu-btn');
+  const menu = document.getElementById('mobile-menu');
+  const setMenu = open => { menu.classList.toggle('hidden', !open); menuBtn.setAttribute('aria-expanded', open); };
+  menuBtn.addEventListener('click', () => setMenu(menu.classList.contains('hidden')));
+  menu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => setMenu(false)));
+  window.addEventListener('scroll', () => document.getElementById('top-bar').classList.toggle('!h-0', window.scrollY > 20));
+</script>
 </body>
 </html>
